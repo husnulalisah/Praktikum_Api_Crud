@@ -42,16 +42,31 @@ dependencies:
 ## HASIL PENGUJIAN 
 
 1. TAMPILAN DAFTAR PENGGUNA READ
+   
 ![Read](images/Read.jpg)
 
-2. TAMBAH PENGGUNA CREATE
+
+
+3. TAMBAH PENGGUNA CREATE
+   
 ![Create](images/Create.jpg)
 
-3. EDIT PENGGUNA UPDATE
+
+
+5. EDIT PENGGUNA UPDATE
+
+
 ![Update](images/Update.jpg)
 
-4. HAPUS PENGGUNA DELETE
+
+
+7. HAPUS PENGGUNA DELETE
+
+   
 ![Delete](images/Delete.jpg)
+
+
+
 
 
 ## KESIMPULAN DAN SARAN
